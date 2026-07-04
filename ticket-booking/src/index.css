@@ -1,0 +1,1072 @@
+/* ===========================
+   GOOGLE FONTS
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    background:#071425;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+}
+
+/* ===========================
+   PAGE BACKGROUNDS
+=========================== */
+
+.app{
+    min-height:100vh;
+    width:100%;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+
+.app::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.home{
+background-image:url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600");
+}
+
+.destinations{
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600");
+}
+
+.flights{
+background-image:url("https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=1600");
+}
+
+.seats{
+background-image:url("https://images.unsplash.com/photo-1540339832862-474599807836?w=1600");
+}
+
+.payment{
+background-image:url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600");
+}
+
+.ticket{
+background-image:url("https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1600");
+}
+
+/* ===========================
+   MAIN WRAPPER
+=========================== */
+
+.content{
+
+position:relative;
+z-index:10;
+
+width:95%;
+max-width:1500px;
+
+margin:auto;
+
+padding:30px;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 0;
+
+}
+
+.logo{
+
+font-size:34px;
+
+font-weight:800;
+
+color:#00d9ff;
+
+letter-spacing:2px;
+
+}
+
+.logo span{
+
+color:white;
+
+}
+
+.navlinks{
+
+display:flex;
+
+gap:35px;
+
+}
+
+.navlinks a{
+
+font-size:17px;
+
+transition:.3s;
+
+}
+
+.navlinks a:hover{
+
+color:#00d9ff;
+
+transform:translateY(-3px);
+
+}
+
+.loginBtn{
+
+padding:12px 30px;
+
+border-radius:50px;
+
+background:linear-gradient(90deg,#00c6ff,#0072ff);
+
+font-weight:600;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.loginBtn:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 15px 30px rgba(0,198,255,.4);
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+min-height:80vh;
+
+}
+
+.heroLeft{
+
+width:55%;
+
+}
+
+.heroLeft h1{
+
+font-size:65px;
+
+font-weight:800;
+
+line-height:1.1;
+
+margin-bottom:20px;
+
+animation:float 3s infinite;
+
+}
+
+.heroLeft p{
+
+font-size:20px;
+
+line-height:35px;
+
+opacity:.9;
+
+margin-bottom:35px;
+
+}
+
+.heroButtons{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.primaryBtn{
+
+padding:18px 45px;
+
+border-radius:50px;
+
+background:#00d9ff;
+
+font-size:18px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.primaryBtn:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 35px rgba(0,217,255,.4);
+
+}
+
+.secondaryBtn{
+
+padding:18px 45px;
+
+border-radius:50px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(20px);
+
+color:white;
+
+font-size:18px;
+
+}
+
+/* ===========================
+   HERO IMAGE
+=========================== */
+
+.heroRight{
+
+width:42%;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.heroRight img{
+
+width:100%;
+
+border-radius:25px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+
+animation:zoom 5s infinite alternate;
+
+}
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+.searchBox{
+
+margin-top:50px;
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+background:rgba(255,255,255,.12);
+
+padding:30px;
+
+border-radius:25px;
+
+backdrop-filter:blur(20px);
+
+box-shadow:0 15px 40px rgba(0,0,0,.3);
+
+}
+
+.searchBox input,
+
+.searchBox select{
+
+padding:15px;
+
+border-radius:12px;
+
+border:none;
+
+font-size:16px;
+
+}
+
+/* ===========================
+   FLOATING PLANE
+=========================== */
+
+.plane{
+
+position:absolute;
+
+top:90px;
+
+left:-250px;
+
+font-size:55px;
+
+animation:planeMove 18s linear infinite;
+
+z-index:20;
+
+}
+
+@keyframes planeMove{
+
+0%{
+
+left:-250px;
+
+}
+
+100%{
+
+left:120%;
+
+}
+
+}
+
+/* ===========================
+   FLOAT ANIMATION
+=========================== */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   IMAGE ZOOM
+=========================== */
+
+@keyframes zoom{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.05);
+
+}
+
+}
+/* =========================================
+   DESTINATIONS SECTION
+========================================= */
+
+.section {
+    padding: 80px 0;
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.sectionSubtitle {
+    text-align: center;
+    color: #d8d8d8;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+/* Destination Grid */
+
+.destinationGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Destination Card */
+
+.destinationCard {
+    background: rgba(255,255,255,.12);
+    backdrop-filter: blur(20px);
+    border-radius: 22px;
+    overflow: hidden;
+    transition: .4s;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.destinationCard:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0,0,0,.4);
+}
+
+.destinationCard img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.destinationCard:hover img {
+    transform: scale(1.08);
+}
+
+.destinationContent {
+    padding: 22px;
+}
+
+.destinationContent h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.destinationContent p {
+    color: #e8e8e8;
+    line-height: 28px;
+    margin-bottom: 15px;
+}
+
+.priceTag {
+    font-size: 24px;
+    color: #00ffd5;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.cardButtons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.bookBtn {
+    flex: 1;
+    padding: 14px;
+    border-radius: 40px;
+    background: linear-gradient(90deg,#00c6ff,#0072ff);
+    color: white;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.bookBtn:hover {
+    transform: scale(1.05);
+}
+
+.videoBtn {
+    flex: 1;
+    padding: 14px;
+    border-radius: 40px;
+    background: rgba(255,255,255,.15);
+    color: white;
+    backdrop-filter: blur(20px);
+    transition: .3s;
+}
+
+.videoBtn:hover {
+    background: rgba(255,255,255,.28);
+}
+
+/* =========================================
+   SPECIAL OFFERS
+========================================= */
+
+.offerSection {
+    margin-top: 90px;
+}
+
+.offerGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+}
+
+.offerCard {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    height: 220px;
+    transition: .4s;
+}
+
+.offerCard:hover {
+    transform: scale(1.03);
+}
+
+.offerCard img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.offerOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,.8), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.offerOverlay h3 {
+    font-size: 28px;
+}
+
+.offerOverlay p {
+    margin-top: 8px;
+    color: #ddd;
+}
+
+/* =========================================
+   AIRLINES SECTION
+========================================= */
+
+.airlineSection {
+    margin-top: 100px;
+}
+
+.airlineGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(170px,1fr));
+    gap: 20px;
+}
+
+.airlineCard {
+    background: rgba(255,255,255,.1);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    transition: .3s;
+}
+
+.airlineCard:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,.18);
+}
+
+.airlineCard img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.airlineCard h4 {
+    font-size: 20px;
+}
+
+/* =========================================
+   TRAVEL STATS
+========================================= */
+
+.statsSection {
+    margin-top: 100px;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.statCard {
+    background: rgba(255,255,255,.12);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+}
+
+.statCard h2 {
+    color: #00e1ff;
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.statCard p {
+    color: white;
+    font-size: 18px;
+}
+
+/* =========================================
+   FEATURE STRIP
+========================================= */
+
+.featureStrip {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.featureIcon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#00c6ff,#0072ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+/* =========================================
+   NEWSLETTER
+========================================= */
+
+.newsletter {
+    margin-top: 120px;
+    text-align: center;
+    background: rgba(255,255,255,.12);
+    backdrop-filter: blur(18px);
+    padding: 60px;
+    border-radius: 30px;
+}
+
+.newsletter h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.newsletter p {
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+.newsletterForm {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.newsletterForm input {
+    width: 350px;
+    max-width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    border: none;
+}
+
+.newsletterForm button {
+    padding: 16px 35px;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#00c6ff,#0072ff);
+    color: white;
+    font-weight: 600;
+}
+/* =====================================================
+   FLIGHT LIST
+===================================================== */
+
+.flightList{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    margin-top:40px;
+}
+
+.flightCard{
+    width:100%;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    border-radius:22px;
+    padding:28px;
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:30px;
+    transition:.35s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.flightCard:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 45px rgba(0,0,0,.35);
+}
+
+.flightInfo{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.flightBlock h3{
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.flightBlock span{
+    color:#d7d7d7;
+}
+
+.priceBox{
+    text-align:right;
+}
+
+.flightPrice{
+    font-size:34px;
+    color:#00ffd5;
+    font-weight:700;
+}
+
+.bookFlightBtn{
+    margin-top:15px;
+    padding:14px 28px;
+    border-radius:40px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:#fff;
+}
+
+/* =====================================================
+   SEAT MAP
+===================================================== */
+
+.seatWrapper{
+    margin-top:60px;
+    display:flex;
+    justify-content:center;
+}
+
+.aircraft{
+    width:700px;
+    max-width:100%;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,.10);
+    backdrop-filter:blur(18px);
+}
+
+.seatGrid{
+    display:grid;
+    grid-template-columns:repeat(6,60px);
+    justify-content:center;
+    gap:12px;
+}
+
+.seat{
+    width:60px;
+    height:60px;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    font-weight:600;
+    transition:.25s;
+    background:#ffffff;
+    color:#222;
+}
+
+.seat:hover{
+    transform:scale(1.08);
+}
+
+.seat.selected{
+    background:#00d67d;
+    color:#fff;
+}
+
+.seat.occupied{
+    background:#555;
+    color:#ddd;
+    cursor:not-allowed;
+}
+
+.legend{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* =====================================================
+   PAYMENT
+===================================================== */
+
+.paymentLayout{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    margin-top:40px;
+}
+
+.paymentCard,
+.summaryCard{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    border-radius:22px;
+    padding:30px;
+}
+
+.paymentCard input,
+.paymentCard select{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    margin-bottom:18px;
+}
+
+.payBtn{
+    width:100%;
+    padding:18px;
+    border-radius:14px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:#fff;
+    font-size:18px;
+}
+
+/* =====================================================
+   BOARDING PASS
+===================================================== */
+
+.ticketCard{
+    max-width:900px;
+    margin:60px auto;
+    background:#fff;
+    color:#222;
+    border-radius:28px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+}
+
+.ticketLeft{
+    padding:40px;
+}
+
+.ticketRight{
+    background:#00b8ff;
+    color:white;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.qrPlaceholder{
+    width:140px;
+    height:140px;
+    background:#fff;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.barcode{
+    letter-spacing:5px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.galleryGrid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.galleryGrid img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.35s;
+}
+
+.galleryGrid img:hover{
+    transform:scale(1.04);
+}
+
+/* =====================================================
+   TESTIMONIALS
+===================================================== */
+
+.reviewGrid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.reviewCard{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    padding:28px;
+    border-radius:20px;
+}
+
+.reviewCard h4{
+    margin-bottom:10px;
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+
+.faq{
+    margin-top:70px;
+}
+
+.faqItem{
+    background:rgba(255,255,255,.10);
+    border-radius:18px;
+    margin-bottom:18px;
+    padding:22px;
+}
+
+.faqItem h3{
+    margin-bottom:10px;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+    margin-top:90px;
+    padding:50px 20px;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.12);
+}
+
+.footerLinks{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin:20px 0;
+}
+
+.footer p{
+    color:#ddd;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.heroLeft,
+.heroRight{
+    width:100%;
+}
+
+.searchBox{
+    grid-template-columns:1fr;
+}
+
+.paymentLayout{
+    grid-template-columns:1fr;
+}
+
+.ticketCard{
+    grid-template-columns:1fr;
+}
+
+.flightCard{
+    grid-template-columns:1fr;
+}
+
+.flightInfo{
+    flex-direction:column;
+}
+
+.seatGrid{
+    grid-template-columns:repeat(4,60px);
+}
+
+}
